@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5"
+    android:gravity="center">
+
+    <!-- Título del menú principal -->
+    <TextView
+        android:id="@+id/texto_titulo_menu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MENÚ PRINCIPAL"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Opción 1: Jugar -->
+    <TextView
+        android:id="@+id/texto_opcion_jugar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎮 JUGAR"
+        android:textSize="22sp"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="20dp"
+        android:padding="10dp"
+        android:background="#E8F5E9"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp" />
+
+    <!-- Opción 2: Configuración -->
+    <TextView
+        android:id="@+id/texto_opcion_configuracion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚙️ CONFIGURACIÓN"
+        android:textSize="22sp"
+        android:textColor="#FF9800"
+        android:layout_marginBottom="20dp"
+        android:padding="10dp"
+        android:background="#FFF3E0"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp" />
+
+    <!-- Opción 3: Puntajes -->
+    <TextView
+        android:id="@+id/texto_opcion_puntajes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏆 PUNTAJES"
+        android:textSize="22sp"
+        android:textColor="#9C27B0"
+        android:layout_marginBottom="20dp"
+        android:padding="10dp"
+        android:background="#F3E5F5"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp" />
+
+    <!-- Opción 4: Ayuda -->
+    <TextView
+        android:id="@+id/texto_opcion_ayuda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="❓ AYUDA"
+        android:textSize="22sp"
+        android:textColor="#2196F3"
+        android:padding="10dp"
+        android:background="#E3F2FD"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp" />
+
+</LinearLayout>
